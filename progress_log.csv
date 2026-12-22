@@ -1,0 +1,3 @@
+date,course_module,gate,external_source,result_status,hints_used,bug_classified,time_min,retest_due,notes
+2026-12-13,CS505-M1,pre-gate-system,taught-sittings+next-day-rep,IN PROGRESS,0,pending,,,Module 1 taught complete 2026-12-13 and retained on next-day rep BEFORE 4-gate system existed; gates not yet run under new system - schedule Gate 2/3 cold pull to verify; do not claim UNASSISTED PASS
+2026-12-21,CS505-M2,pre-gate-system,Problem-Set-2-Part-A,IN PROGRESS,0,pending,,,Sittings 1-2 taught; Q1 graded 4/6 (missed open statement + liar paradox); Q2 understood without stating falsehood; sitting 3 implication next Tue 2026-12-22 20:30 CT
